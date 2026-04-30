@@ -20,10 +20,7 @@ A Python-based networking tool designed to scan specific ports on a target host 
 ## 📝 How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Eng-
-   Dalaa/Interactive-Port-Scanner
-   .git](https://github.com/Eng-Dalaa
-   /Interactive-Port-Scanner.git)
+   git clone https://github.com/Eng-Dalaa/Interactive-Port-Scanner.git
    
 2.Navigate to the directory:
 cd Interactive-Port-Scanner
