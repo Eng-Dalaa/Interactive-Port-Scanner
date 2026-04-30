@@ -34,3 +34,5 @@ python3 port_scanner.py
 Educational Context
 ​Developed as part of my practical learning in Computer Science & IT at KL University. This tool helps in understanding how services communicate over a network and the importance of securing open ports.
 ​Maintained by: Eng. Dalaa 👩‍💻
+
+Check out my latest [Nmap NSE Analysis Report](./Nmap_NSE_Analysis.md).
